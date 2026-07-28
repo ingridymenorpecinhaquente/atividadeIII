@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+ <html">
+ <head>
+    <title>Portfólio</title>
+</head>
+<body>
+    <h1>Meu Portfólio</h1>
+    <h2>Cursos</h2>
+
+    <ul>
+        <% dados.cursos.forEach(curso=>{ %>
+            <li>
+                <strong><%= curso.nome %></strong> - <%= curso.horas %> 
+            </li>
+        
+        <% }) %>
+    </ul> 
+    <h2>Certificados</h2>
+    <ul>
+        <% dados.certificados.forEach(certificado =>{%>
+        <li>
+            <strong><%= certificado.titulo %></strong> - <%= certificado.ano %>
+        </li>
+        <% }) %>
+    </ul>
+</body>
+</html>
